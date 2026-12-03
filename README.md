@@ -1,2 +1,2 @@
 # Poovarasi
-Animated patato
+Animated potato 
